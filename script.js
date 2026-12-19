@@ -30,7 +30,7 @@ d:"Perruque lace closure en cheveux vierges chinois, ombré marron. Le double dr
 {n:"Ombré rouge 10\"",c:"lace",s:"closure",p:95000,nv:1,img:["images/ombre-rouge-10-1.jpg","images/ombre-rouge-10-2.jpg","images/ombre-rouge-10-3.jpg"],
 sp:[["Longueur","10 pouces (≈ 25 cm)"],["Poids","300 g, double drawn (DD)"],["Cheveux","Virgin hair chinois"],["Couleur","Ombré rouge"],["Lace","6x6 HD, closure"]],
 d:"Carré court lace closure en cheveux vierges chinois, ombré rouge. Le double drawn et les 300 g donnent un volume généreux, et la dentelle HD 6x6 reste discrète sur la peau."},
-{n:"Noir naturel 10\"",c:"lace",s:"closure",p:null,nv:1,img:["images/noir-naturel-10-1.jpg","images/noir-naturel-10-2.jpg","images/noir-naturel-10-3.jpg"],
+{n:"Noir naturel 10\"",c:"lace",s:"closure",p:88000,nv:1,img:["images/noir-naturel-10-1.jpg","images/noir-naturel-10-2.jpg","images/noir-naturel-10-3.jpg"],
 sp:[["Longueur","10 pouces (≈ 25 cm)"],["Poids","200 g, double drawn (DD)"],["Cheveux","Virgin hair chinois"],["Couleur","Noir naturel (1B)"],["Lace","6x6 HD, closure"]],
 d:"Carré court lace closure en cheveux vierges chinois, noir naturel 1B. Des ondulations souples, des cheveux double drawn et une dentelle HD 6x6 discrète."}
 ],
